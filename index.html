@@ -52,14 +52,14 @@
   div.link.soon{background:#F3F1F4;border-style:dashed;border-color:#CFCAD4;color:#4A4550}
   div.link.soon .num{background:#E7E3EA;color:#4A4550}
 
-  .cal{background:#FFFEFC;border:2px solid var(--pink);border-radius:18px;padding:12px}
+  .cal{background:#FFFEFC;border:2px solid var(--pink);border-radius:18px;padding:18px 20px}
   .cal img{display:block;width:100%;height:auto;border-radius:10px}
-  .cal-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+  .cal-actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
   .btn{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:999px;background:var(--pink-bg);color:var(--pink-ink);border:1.5px solid var(--pink)}
   .btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-  .keydates{display:grid;gap:6px;margin:12px 4px 2px;padding:0;list-style:none}
-  .keydates li{font-size:14.5px;color:var(--body)}
-  .keydates b{color:var(--pink-ink);display:inline-block;min-width:118px}
+  .keydates{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+  .keydates li{display:grid;grid-template-columns:168px 1fr;column-gap:12px;align-items:start;font-size:15px;line-height:1.5;color:var(--body)}
+  .keydates b{color:var(--pink-ink);white-space:nowrap}
 
   .login-note{margin:0 2px 12px;font-size:clamp(10px, calc((100vw - 44px) / 27.5), 15px);white-space:nowrap;color:var(--body)}
   .login-note b{color:var(--ink)}
@@ -69,8 +69,7 @@
     header h1{font-size:25px}
     .grid2{grid-template-columns:1fr}
     .kind{display:none}
-    .keydates b{display:block;min-width:0}
-    .keydates li{margin-bottom:4px}
+    .keydates li{grid-template-columns:138px 1fr;column-gap:8px;font-size:14px}
   }
 </style>
 </head>
@@ -89,7 +88,6 @@
   <section class="pink" aria-labelledby="h-cal">
     <div class="sec-h"><span class="tag">일정</span><h2 id="h-cal">12월 작성 일정</h2></div>
     <div class="cal">
-      <a href="assets/calendar-2026-12.png" target="_blank" rel="noopener"><img src="assets/calendar-2026-12.png" alt="2026학년도 생활기록부 12월 일정 달력" width="3600" height="2920"></a>
       <ul class="keydates">
         <li><b>12/18(금)</b> 담임·동아리 1차 누가기록 입력 완료 및 이수시간 반영</li>
         <li><b>12/23(수)</b> 과세특·창체·동아리 특기사항 입력 완료</li>
